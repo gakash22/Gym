@@ -1,0 +1,5 @@
+{
+  "name": "Gym Membership Management",
+  "description": "A full-stack gym membership management system with HTML, CSS, JS frontend and Node.js/MySQL backend.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym Management - Plans</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">Gym Master</div>
+        <ul id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="plans.html">Plans</a></li>
+            <li id="login-link"><a href="login.html">Login</a></li>
+            <li id="register-link"><a href="register.html">Register</a></li>
+            <li id="membership-link" style="display:none;"><a href="membership.html">My Membership</a></li>
+            <li id="admin-link" style="display:none;"><a href="#admin-section">Admin</a></li>
+            <li id="logout-link" style="display:none;"><a href="#" onclick="logout()">Logout</a></li>
+        </ul>
+    </nav>
+
+    <section id="plans-section">
+        <h2>Available Gym Plans</h2>
+        <div id="plans-container" class="plans-grid">
+            <!-- Plans will be loaded here via JS -->
+        </div>
+    </section>
+
+    <section id="admin-section" style="display:none;">
+        <h2>Admin: Add New Plan</h2>
+        <form id="add-plan-form">
+            <input type="text" id="plan-name" placeholder="Plan Name" required>
+            <input type="number" id="plan-price" placeholder="Price" required>
+            <input type="text" id="plan-duration" placeholder="Duration (e.g., 1 Month)" required>
+            <button type="submit">Add Plan</button>
+        </form>
+
+        <h2>Admin Dashboard</h2>
+        <div id="admin-dashboard">
+            <section id="admin-users">
+                <h3>Users</h3>
+                <div id="users-list">Loading users...</div>
+            </section>
+            <section id="admin-memberships">
+                <h3>All Memberships</h3>
+                <div id="memberships-list">Loading memberships...</div>
+            </section>
+            <section id="admin-contacts">
+                <h3>Contact Submissions</h3>
+                <div id="contacts-list">Loading contacts...</div>
+            </section>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Gym Membership Management System</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

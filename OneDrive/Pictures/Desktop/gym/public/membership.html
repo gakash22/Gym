@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym Management - My Membership</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">Gym Master</div>
+        <ul id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="plans.html">Plans</a></li>
+            <li id="login-link"><a href="login.html">Login</a></li>
+            <li id="register-link"><a href="register.html">Register</a></li>
+            <li id="membership-link" style="display:none;"><a href="membership.html">My Membership</a></li>
+            <li id="logout-link" style="display:none;"><a href="#" onclick="logout()">Logout</a></li>
+        </ul>
+    </nav>
+
+    <section id="membership-section">
+        <h2>My Membership Details</h2>
+        <div id="membership-details">
+            <!-- Membership info will be loaded here -->
+            <p>Loading your membership details...</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Gym Membership Management System</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
